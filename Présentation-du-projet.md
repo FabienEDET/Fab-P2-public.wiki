@@ -1,10 +1,10 @@
 ### 1.1 Présentation de l’entreprise
-Le projet consiste à vendre des abonnements cinéma multi-enseigne sans engagement à partir d’une interface web. Le site se nomme **Ciném’Addict** et a été créé en juin 2019.
+Le projet consiste à vendre des abonnements cinéma multi-enseigne mensuels sans engagement à partir d’une interface web. Le site se nomme Ciném’Addict et a été créé en juin 2019. Il y sera proposé 3 formules d’abonnement différentes et évolutives à des prix différents également selon l’offre souscrite.
 A ce jour, il n’existe pas d’offre concurrente, chaque enseigne ne proposant que des abonnements pour ses propres salles.
 Ce site web est le point de rencontre unique entre notre offre et le marché composé de clients potentiels.
 
 ### 1.2 Objectifs globaux
-Il s’agit d’un site de e-commerce destiné à vendre des abonnements cinéma multi-enseigne sans engagement.  L’objectif est dans un premier temps de proposer aux abonnés une offre leur permettant d’aller dans n’importe quel cinéma de façon illimitée à un coût réduit. Dans un second temps, le site proposera des outils devant permettre aux abonnés de sélectionner leur cinéma en fonction de critères de recherche personnalisables et de consultation d’avis archivés sur Google notamment.
+Il s’agit d’un site de e-commerce destiné à vendre des abonnements cinéma multi-enseigne mensuels sans engagement.  L’objectif est dans un premier temps de proposer aux abonnés une offre leur permettant d’aller dans n’importe quel cinéma de façon illimitée à un coût réduit. Dans un second temps, le site proposera des outils devant permettre aux abonnés de sélectionner leur cinéma en fonction de critères de recherche personnalisables et de consultation d’avis archivés sur Google notamment.
 
 ### 1.3 Cible
 Les cibles principales sont les particuliers majeurs. La clientèle potentielle est un ensemble hétéroclite de personnes utilisant internet sur un ordinateur ou sur un smartphone. Le point commun des clients potentiels est qu’ils vont - ou souhaitent aller - au cinéma de façon régulière.
