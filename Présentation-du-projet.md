@@ -15,7 +15,7 @@ Le premier objectif est de réunir un maximum de cinémas partenaires afin de pr
 L’objectif en terme de vente n’est pas chiffré à cet instant. La fréquentation de la page devra être maximale avec une campagne promotionnelle physique et dématérialisée intensive durant le lancement.
 
 ### 1.5 Périmètre du projet
-Le site sera proposer initialement en anglais et sera multilingue avec une version en français et en russe, sans modification du contenu.
+Le site sera proposé initialement en anglais et sera multilingue avec une version en français et en russe, sans modification du contenu.
 Le site sera adapté aux supports mobiles afin d’être accessible au plus grand nombre tout en garantissant une user experience agréable et fluide.
 
 ### 1.6 L’existant
