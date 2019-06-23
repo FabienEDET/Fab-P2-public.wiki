@@ -1,5 +1,5 @@
 ### 1.1 Présentation de l’entreprise
-Le projet consiste à vendre des abonnements cinéma multi-enseigne sans engagement à partir d’une interface web. Le site se nomme Ciném’Addict et a été créé en juin 2019.
+Le projet consiste à vendre des abonnements cinéma multi-enseigne sans engagement à partir d’une interface web. Le site se nomme **Ciném’Addict** et a été créé en juin 2019.
 A ce jour, il n’existe pas d’offre concurrente, chaque enseigne ne proposant que des abonnements pour ses propres salles.
 Ce site web est le point de rencontre unique entre notre offre et le marché composé de clients potentiels.
 
